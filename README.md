@@ -27,4 +27,4 @@ To edit a lesson, change its entry in `LESSONS` in `content.js`. Each question l
 
 Facts were checked against AWS and Saudi government pages on 4 December 2026. AWS changes often, so confirm anything you rely on.
 
-Independent study project by Abdullah Alsumairi. Not affiliated with or endorsed by Amazon Web Services. AWS and the service names are trademarks of Amazon.com, Inc. or its affiliates.
+Independent study project by Abdulaziz Alsumairi. Not affiliated with or endorsed by Amazon Web Services. AWS and the service names are trademarks of Amazon.com, Inc. or its affiliates.

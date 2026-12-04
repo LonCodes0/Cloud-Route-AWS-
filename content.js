@@ -1209,8 +1209,8 @@ const UI = {
   svcCount: ["{s} of {n} services", "{s} من {n} خدمة"],
   svcNone: ["No service matches. Try a shorter word or clear the search.", "ما فيه خدمة مطابقة. جرّب كلمة أقصر أو امسح البحث."],
   svcVs: ["Often confused with", "تختلط عادة مع"],
-  footer1: ["Built by Abdullah Alsumairi as a study project that follows the AWS Cloud Practitioner pathway offered by MCIT on FutureX. Facts were checked against AWS and Saudi government pages on 4 December 2026. AWS changes often, so confirm anything you rely on.",
-            "بناه عبدالله السميري كمشروع دراسي يمشي مع مسار AWS Cloud Practitioner المقدّم من وزارة الاتصالات وتقنية المعلومات على منصة FutureX. تمت مراجعة المعلومات من صفحات AWS والجهات الحكومية السعودية في 4 ديسمبر 2026، و AWS تتغير كثير فتأكد من أي معلومة تعتمد عليها."],
+  footer1: ["Built by Abdulaziz Alsumairi as a study project that follows the AWS Cloud Practitioner pathway offered by MCIT on FutureX. Facts were checked against AWS and Saudi government pages on 4 December 2026. AWS changes often, so confirm anything you rely on.",
+            "بناه عبدالعزيز السميري كمشروع دراسي يمشي مع مسار AWS Cloud Practitioner المقدّم من وزارة الاتصالات وتقنية المعلومات على منصة FutureX. تمت مراجعة المعلومات من صفحات AWS والجهات الحكومية السعودية في 4 ديسمبر 2026، و AWS تتغير كثير فتأكد من أي معلومة تعتمد عليها."],
   footer2: ["Independent study guide. Not affiliated with or endorsed by Amazon Web Services. AWS and the service names are trademarks of Amazon.com, Inc. or its affiliates.",
             "دليل دراسي مستقل، وما له علاقة رسمية بـ Amazon Web Services ولا تعتمده. AWS وأسماء الخدمات علامات تجارية لشركة Amazon.com أو الشركات التابعة لها."]
 };
